@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output videos
+output_videos/
+
+# Large input files
+input_videos/*.mp4
