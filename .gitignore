@@ -1,17 +1,13 @@
-# Python virtual environment
-venv/
-env/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Output videos
+# Large media files
+input_videos/
 output_videos/
 
-# Large input files
-input_videos/*.mp4
+# Audio files
+*.mp4
+*.wav
+
+# Python virtual env
+venv/
+
+# Cache
+__pycache__/
